@@ -75,5 +75,7 @@ dependencies {
 
     debugImplementation "androidx.compose.ui:ui-tooling"
     debugImplementation "androidx.compose.ui:ui-test-manifest"
+    // Swipe-to-refresh for Compose
+    implementation("com.google.accompanist:accompanist-swiperefresh:0.36.0")
 
 }
